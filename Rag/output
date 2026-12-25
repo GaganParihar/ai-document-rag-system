@@ -1,0 +1,51 @@
+            OUTPUT
+(3, 384)
+Ask a question: What is the relationship between Machine Learning and AI?
+
+Answer:
+
+    Answer the question using only the context below.
+
+    If the answer is not present in the context,
+    say: I don't know based on the provided context.
+
+    Context:
+    Artificial Intelligence
+
+Artificial Intelligence is a field of computer science
+that focuses on creating machines capable of performing
+tasks that normally require human intelligence.
+
+Machine Learning
+
+Machine Learning is a subset of Artificial Intelligence.
+It allows computers to learn patterns from data without
+being explicitly programmed for every task.
+
+Deep Learning
+
+Deep Learning is a subset of Machine Learning.
+It uses neural networks with multiple layers to learn
+complex patterns from l
+t of Machine Learning.
+It uses neural networks with multiple layers to learn
+complex patterns from large amounts of data.
+
+Natural Language Processing
+
+Natural Language Processing is a field of AI that
+focuses on understanding and generating human language.
+
+RAG
+
+Retrieval-Augmented Generation combines information
+retrieval with language model generation.
+It allows an LLM to use external knowledge when answering
+questions.
+when answering
+questions.
+
+    Question:
+    What is the relationship between Machine Learning and AI?
+
+    Answer:
