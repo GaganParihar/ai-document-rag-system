@@ -11,7 +11,7 @@ model = SentenceTransformer(
 #Load and chunk documents
 def load_documents():
     with open(
-        "MiniProjects/Week4/Rag/documents/knowledge.txt",
+        "Rag/documents/knowledge.txt",
         "r",
         encoding="utf-8"
     ) as file:
