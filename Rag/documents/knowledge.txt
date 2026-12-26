@@ -27,3 +27,15 @@ Retrieval-Augmented Generation combines information
 retrieval with language model generation.
 It allows an LLM to use external knowledge when answering
 questions.
+
+Java
+
+Java is an object-oriented programming language.
+It is commonly used for backend development.
+Spring Boot is a popular Java framework.
+
+Python
+
+Python is a high-level programming language.
+It is commonly used in machine learning,
+artificial intelligence and automation.
